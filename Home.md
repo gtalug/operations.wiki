@@ -4,6 +4,7 @@ Welcome to the operations wiki!
 
 ### Meeting
 
+[Create Issue](https://github.com/gtalug/operations/issues/new?title=%3Cmonth%3E%20%3Cyear%3E%20Meeting&labels=Meetings&body=-%20%5B%20%5D%20Find%20a%20speaker%0A-%20%5B%20%5D%20Get%20talk%20description%20from%20speaker%0A-%20%5B%20%5D%20Send%20out%20the%20announce%20message%20to%20%3Cannounce%40gtalug.org%3E%0A-%20%5B%20%5D%20Create%20Facebook%20and%20Google%2B%20events%0A-%20%5B%20%5D%20Schedule%20tweets%20in%20TweetDeck%20%28week%20before%2C%20day%20before%2C%20day%20of%29%0A-%20%5B%20%5D%20Start%20a%20discussion%20on%20the%20%3Ctalk%40gtalug.org%3E%20about%20where%20we%20are%20going%20to%20dinner%0A-%20%5B%20%5D%20Email%20the%20speaker%20the%20day%20before%20the%20meeting%20to%20give%20contact%20information%20and%20ask%20if%20they%20have%20any%20requirments%0A-%20%5B%20%5D%20Get%20presentation%20resources%20%28i.e.%20presentation%20file%29%20from%20the%20speaker)
 ```
 - [ ] Find a speaker
 - [ ] Get talk description from speaker
